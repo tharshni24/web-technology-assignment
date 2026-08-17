@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Fundamental Web Concepts</title>
+
+    <style>
+        /* Basic page styling */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background-color: #f4f7fb;
+            color: #222;
+        }
+
+        header {
+            background-color: #1e3a8a;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        section {
+            background-color: white;
+            margin: 20px auto;
+            padding: 20px;
+            width: 85%;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h2 {
+            color: #1e3a8a;
+        }
+
+        /* Diagram boxes */
+        .diagram {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+            margin: 20px;
+            flex-wrap: wrap;
+        }
+
+        .box {
+            background-color: #dbeafe;
+            border: 2px solid #2563eb;
+            padding: 15px;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        .arrow {
+            font-size: 25px;
+            color: #2563eb;
+        }
+
+        code {
+            background-color: #eee;
+            padding: 5px;
+            border-radius: 4px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 15px;
+        }
+
+        th, td {
+            border: 1px solid #aaa;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background-color: #dbeafe;
+        }
+
+        footer {
+            text-align: center;
+            background-color: #1e3a8a;
+            color: white;
+            padding: 15px;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- Page heading -->
+    <header>
+        <h1>Fundamental Concepts of the World Wide Web</h1>
+        <p>Web Technology - Assignment I</p>
+    </header>
+
+
+    <!-- 1. Internet Overview -->
+    <section>
+        <h2>1. Internet Overview</h2>
+
+        <p>
+            The Internet is a worldwide network of interconnected computers
+            and devices. It allows users to communicate, share information,
+            access websites, send emails and use online services.
+        </p>
+
+        <div class="diagram">
+            <div class="box">Computer</div>
+            <div class="arrow">↔</div>
+            <div class="box">Internet</div>
+            <div class="arrow">↔</div>
+            <div class="box">Web Server</div>
+        </div>
+    </section>
+
+
+    <!-- 2. Computer Network Concepts -->
+    <section>
+        <h2>2. Fundamental Computer Network Concepts</h2>
+
+        <p>
+            A computer network is a group of connected computers and devices
+            that communicate and share resources.
+        </p>
+
+        <ul>
+            <li><b>LAN:</b> Local Area Network used in a small area.</li>
+            <li><b>WAN:</b> Wide Area Network covering a large geographical area.</li>
+            <li><b>IP Address:</b> Identifies a device on a network.</li>
+            <li><b>Protocol:</b> A set of rules used for communication.</li>
+            <li><b>TCP/IP:</b> Important protocols used for Internet communication.</li>
+        </ul>
+
+        <div class="diagram">
+            <div class="box">Device 1</div>
+            <div class="arrow">↔</div>
+            <div class="box">Network</div>
+            <div class="arrow">↔</div>
+            <div class="box">Device 2</div>
+        </div>
+    </section>
+
+
+    <!-- 3. URL -->
+    <section>
+        <h2>3. URL and its Structure</h2>
+
+        <p>
+            URL stands for <b>Uniform Resource Locator</b>.
+            It is the address used to locate a resource on the Internet.
+        </p>
+
+        <p>
+            Example:
+            <code>https://www.example.com/index.html</code>
+        </p>
+
+        <div class="diagram">
+            <div class="box">https://</div>
+            <div class="box">www.example.com</div>
+            <div class="box">/index.html</div>
+        </div>
+
+        <ul>
+            <li><b>https:</b> Protocol</li>
+            <li><b>www.example.com:</b> Domain name</li>
+            <li><b>/index.html:</b> Resource or webpage path</li>
+        </ul>
+    </section>
+
+
+    <!-- 4. Domain Name -->
+    <section>
+        <h2>4. Domain Name</h2>
+
+        <p>
+            A domain name is a human-readable name used to identify a website.
+            It is easier to remember than an IP address.
+        </p>
+
+        <p>
+            Example:
+            <code>www.google.com</code>
+        </p>
+
+        <div class="diagram">
+            <div class="box">Domain Name</div>
+            <div class="arrow">↓</div>
+            <div class="box">IP Address</div>
+            <div class="arrow">↓</div>
+            <div class="box">Web Server</div>
+        </div>
+    </section>
+
+
+    <!-- 5. Browser and Server -->
+    <section>
+        <h2>5. Web Browsers and Web Servers</h2>
+
+        <p>
+            A <b>web browser</b> is software used to access and display
+            websites. Examples include Google Chrome, Microsoft Edge,
+            Firefox and Safari.
+        </p>
+
+        <p>
+            A <b>web server</b> is a computer or software that stores
+            website files and sends them to clients when requested.
+        </p>
+
+        <div class="diagram">
+            <div class="box">Web Browser<br>(Client)</div>
+            <div class="arrow">Request →</div>
+            <div class="box">Web Server</div>
+            <div class="arrow">← Response</div>
+            <div class="box">Web Page</div>
+        </div>
+    </section>
+
+
+    <!-- 6. Working Principle -->
+    <section>
+        <h2>6. Working Principle of a Website</h2>
+
+        <p>
+            When a user enters a website address in a browser, the browser
+            sends a request to the appropriate web server. The server processes
+            the request and sends the required files back to the browser.
+        </p>
+
+        <div class="diagram">
+            <div class="box">1. User enters URL</div>
+            <div class="arrow">→</div>
+            <div class="box">2. Browser sends request</div>
+            <div class="arrow">→</div>
+            <div class="box">3. Server processes</div>
+            <div class="arrow">→</div>
+            <div class="box">4. Response displayed</div>
+        </div>
+
+        <ol>
+            <li>User enters the URL.</li>
+            <li>Browser finds the required server.</li>
+            <li>Browser sends an HTTP/HTTPS request.</li>
+            <li>Web server processes the request.</li>
+            <li>Server sends a response.</li>
+            <li>Browser displays the webpage.</li>
+        </ol>
+    </section>
+
+
+    <!-- 7. Client vs Server -->
+    <section>
+        <h2>7. Client-side vs Server-side Scripting</h2>
+
+        <table>
+            <tr>
+                <th>Client-side Scripting</th>
+                <th>Server-side Scripting</th>
+            </tr>
+
+            <tr>
+                <td>Runs in the user's web browser.</td>
+                <td>Runs on the web server.</td>
+            </tr>
+
+            <tr>
+                <td>Used for webpage interaction and dynamic effects.</td>
+                <td>Used for processing data and business logic.</td>
+            </tr>
+
+            <tr>
+                <td>Common language: JavaScript.</td>
+                <td>Examples: Java, Python, PHP, Node.js.</td>
+            </tr>
+
+            <tr>
+                <td>Can respond quickly to user actions.</td>
+                <td>Communicates with databases and other services.</td>
+            </tr>
+        </table>
+
+        <div class="diagram">
+            <div class="box">Client<br>HTML + CSS + JavaScript</div>
+            <div class="arrow">↔</div>
+            <div class="box">Server<br>Server-side Code + Database</div>
+        </div>
+    </section>
+
+
+    <!-- Conclusion -->
+    <section>
+        <h2>Conclusion</h2>
+
+        <p>
+            The World Wide Web works through communication between clients
+            and servers. Understanding the Internet, networks, URLs, domain
+            names, browsers and servers helps us understand how websites work.
+            Client-side and server-side scripting together provide interactive
+            and dynamic web applications.
+        </p>
+    </section>
+
+
+    <footer>
+        <p>Web Technology - Assignment I | Q1</p>
+    </footer>
+
+</body>
+</html>

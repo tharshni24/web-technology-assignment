@@ -1,0 +1,128 @@
+/* Basic Style */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #fff5f7;
+}
+
+/* Header */
+header {
+    background-color: #e91e63;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* Text Effect */
+header h1 {
+    text-shadow: 2px 2px 4px black;
+}
+
+/* Navigation */
+nav {
+    background-color: #333;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: #ff4081;
+}
+
+/* Banner */
+.banner {
+    text-align: center;
+    padding: 50px;
+    background: linear-gradient(to right, #ffc1d6, #fff);
+    border: 3px solid #e91e63;
+}
+
+.banner h2 {
+    font-size: 35px;
+}
+
+/* CSS Animation */
+.banner h2 {
+    animation: moveText 2s infinite alternate;
+}
+
+@keyframes moveText {
+    from {
+        transform: translateX(-20px);
+    }
+
+    to {
+        transform: translateX(20px);
+    }
+}
+
+button {
+    background-color: #e91e63;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #ad1457;
+}
+
+/* Multiple Column Layout */
+.products {
+    display: flex;
+    gap: 20px;
+    padding: 20px;
+}
+
+.product {
+    flex: 1;
+    background-color: white;
+    border: 2px solid #e91e63;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+}
+
+.product img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.title {
+    text-align: center;
+    color: #e91e63;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    .products {
+        flex-direction: column;
+    }
+
+    nav a {
+        display: block;
+        margin: 8px;
+    }
+}

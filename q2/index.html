@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Admission Form</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Student Admission Form</h1>
+
+        <!-- Media Element -->
+        <img src="college.jpg" alt="College Image">
+
+        <form>
+
+            <label>Student Name:</label>
+            <input type="text" placeholder="Enter your name">
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email">
+
+            <label>Phone Number:</label>
+            <input type="tel" placeholder="Enter phone number">
+
+            <label>Date of Birth:</label>
+            <input type="date">
+
+            <label>Gender:</label>
+            <div class="option">
+                <input type="radio" name="gender"> Male
+                <input type="radio" name="gender"> Female
+            </div>
+
+            <label>Course:</label>
+            <select>
+                <option>Select Course</option>
+                <option>Computer Science</option>
+                <option>Electronics</option>
+                <option>Mechanical</option>
+                <option>Civil</option>
+            </select>
+
+            <label>Address:</label>
+            <textarea rows="4" placeholder="Enter your address"></textarea>
+
+            <label>Upload Photo:</label>
+            <input type="file">
+
+            <label>Interested Activities:</label>
+            <div class="option">
+                <input type="checkbox"> Sports
+                <input type="checkbox"> Music
+                <input type="checkbox"> Coding
+            </div>
+
+            <!-- Audio -->
+            <label>College Audio:</label>
+            <audio controls>
+                <source src="welcome.mp3" type="audio/mpeg">
+            </audio>
+
+            <div class="buttons">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
